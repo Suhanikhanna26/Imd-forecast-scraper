@@ -3638,3 +3638,10 @@ scrape_time,station,forecast_date,max_temp,min_temp,forecast,warning
 2026-12-19 21:04:07.761732,Mumbai-Colaba,23-DEC,31,24,Fog mist in the morning and partly cloudy sky later,No warning
 2026-12-19 21:04:07.796123,Mumbai-Colaba,24-DEC,30,23,Fog mist in the morning and partly cloudy sky later,No warning
 2026-12-19 21:04:07.830455,Mumbai-Colaba,25-DEC,29,21,Partly cloudy sky towards afternoon or evening,No warning
+2026-12-20 04:29:42.840816,Mumbai-Colaba,20-DEC,32,23,Mainly Clear sky,No warning
+2026-12-20 04:29:42.877825,Mumbai-Colaba,21-DEC,33,24,Mainly Clear sky,No warning
+2026-12-20 04:29:42.912476,Mumbai-Colaba,22-DEC,32,25,Fog mist in the morning and partly cloudy sky later,No warning
+2026-12-20 04:29:42.947416,Mumbai-Colaba,23-DEC,31,24,Fog mist in the morning and partly cloudy sky later,No warning
+2026-12-20 04:29:42.981942,Mumbai-Colaba,24-DEC,30,23,Fog mist in the morning and partly cloudy sky later,No warning
+2026-12-20 04:29:43.017446,Mumbai-Colaba,25-DEC,29,21,Partly cloudy sky towards afternoon or evening,No warning
+2026-12-20 04:29:43.053593,Mumbai-Colaba,26-DEC,29,21,Partly cloudy sky towards afternoon or evening,No warning
